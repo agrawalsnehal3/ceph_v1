@@ -1,0 +1,21 @@
+@use './src/styles/vendor/variables' as vv;
+
+.pool-pg-status-col {
+  min-width: 20rem;
+}
+
+.pg-clean {
+  color: vv.$success;
+}
+
+.pg-working {
+  color: vv.$primary;
+}
+
+.pg-warning {
+  color: vv.$warning;
+}
+
+.pg-unknown {
+  color: vv.$danger;
+}

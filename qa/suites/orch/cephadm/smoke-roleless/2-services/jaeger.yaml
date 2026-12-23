@@ -1,0 +1,8 @@
+tasks:
+- cephadm.shell:
+    host.a:
+      - ceph orch apply jaeger
+- cephadm.wait_for_service:
+    service: elasticsearch
+- cephadm.wait_for_service:
+    service: jaeger

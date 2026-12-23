@@ -1,0 +1,3 @@
+libcephsqlite.so libsqlite3-mod-ceph #MINVER#
+ cephsqlite_setcct@Base 15.2.0-1
+ sqlite3_cephsqlite_init@Base 15.2.0-1
